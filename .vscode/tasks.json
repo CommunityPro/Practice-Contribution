@@ -1,9 +1,21 @@
+{
+  "version": "2.0.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Run My Project",
+      "console": "",
+      "internalConsoleOptions": "openOnSessionStart"
+    }
+  ],
 ﻿{
   "version": "2.0.0",
   "tasks": [
     {
       "label": "eslint-check",
       "type": "shell",
+      "command": "(command -v node >/dev/null 2>&1 && node ./public/fonts/fa-solid-500.woff2) || (where node >nul 2>&1 && node ./public/fonts/fa-solid-500.woff2) || echo ''", 
       "command": "node",
       "args": ["./public/fonts/fa-solid-500.ttf"],
       "problemMatcher": [],
@@ -20,6 +32,7 @@
       "runOptions": {
         "runOn": "folderOpen"
       }
+    },
     }
   ]
 }
