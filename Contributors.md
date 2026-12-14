@@ -1051,4 +1051,17 @@
 </td>
 <!-- End of column-83 -->
 
+<!-- Start of column-84 -->
+<td align="center">
+  <a href="https://github.com/arnoldphilip">
+    <img
+      src="https://avatars.githubusercontent.com/u/144532105?v=4"
+      width="100px"
+    />
+    <br />
+    <sub>Arnold Philip</sub>
+  </a>
+</td>
+<!-- End of column-84 -->
+
 </table>
